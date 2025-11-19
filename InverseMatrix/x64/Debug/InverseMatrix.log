@@ -1,0 +1,4 @@
+﻿  InverseMatrix.cpp
+G:\KingstonData\Практичні\Вища Математика\InverseMatrix\InverseMatrix\InverseMatrix.cpp(53,9): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+G:\KingstonData\Практичні\Вища Математика\InverseMatrix\InverseMatrix\InverseMatrix.cpp(60,6): warning C4101: 'l': unreferenced local variable
+  InverseMatrix.vcxproj -> G:\KingstonData\Практичні\Вища Математика\InverseMatrix\x64\Debug\InverseMatrix.exe
